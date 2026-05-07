@@ -1,0 +1,26 @@
+[
+  {
+    "return_id": "RET-FD0069",
+    "order_id": "ORD-1001",
+    "reason": "wrong_size",
+    "status": "pickup_scheduled",
+    "pickup_window": "May 08, 10 AM - 7 PM",
+    "created_at": "2026-05-06T18:32:14.220467"
+  },
+  {
+    "return_id": "RET-2FC5A8",
+    "order_id": "ORD-1001",
+    "reason": "wrong_item",
+    "status": "pickup_scheduled",
+    "pickup_window": "May 08, 10 AM - 7 PM",
+    "created_at": "2026-05-06T18:46:51.401214"
+  },
+  {
+    "return_id": "RET-968B6B",
+    "order_id": "ORD-1001",
+    "reason": "wrong_size",
+    "status": "pickup_scheduled",
+    "pickup_window": "May 08, 10 AM - 7 PM",
+    "created_at": "2026-05-06T18:47:18.376526"
+  }
+]

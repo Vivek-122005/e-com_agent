@@ -1,0 +1,849 @@
+[
+  {
+    "id": "P-501",
+    "name": "boAt Airdopes 141",
+    "category": "Electronics",
+    "price": 1599,
+    "in_stock": true,
+    "rating": 4.2,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Wireless earbuds with 42-hour total playtime, IPX4 water resistance, and Bluetooth 5.0.",
+    "specs": {
+      "battery": "42hr total",
+      "connectivity": "Bluetooth 5.0",
+      "water_resistance": "IPX4",
+      "weight": "38g"
+    },
+    "tags": [
+      "earbuds",
+      "wireless",
+      "audio",
+      "bluetooth",
+      "under 2000"
+    ]
+  },
+  {
+    "id": "P-502",
+    "name": "Realme Buds Air 3 Neo",
+    "category": "Electronics",
+    "price": 1999,
+    "in_stock": true,
+    "rating": 4.3,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Low-latency wireless earbuds with deep bass and long battery life.",
+    "specs": {
+      "battery": "30hr total",
+      "connectivity": "Bluetooth 5.2",
+      "water_resistance": "IPX5",
+      "weight": "40g"
+    },
+    "tags": [
+      "earbuds",
+      "wireless",
+      "gaming",
+      "under 2000"
+    ]
+  },
+  {
+    "id": "P-503",
+    "name": "Noise ColorFit Pulse",
+    "category": "Electronics",
+    "price": 1799,
+    "in_stock": true,
+    "rating": 4.1,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Smartwatch with heart-rate tracking, SpO2, and 7-day battery.",
+    "specs": {
+      "battery": "7 days",
+      "display": "1.69 inch TFT",
+      "water_resistance": "IP68",
+      "weight": "45g"
+    },
+    "tags": [
+      "smartwatch",
+      "fitness",
+      "wearable",
+      "under 2000"
+    ]
+  },
+  {
+    "id": "P-504",
+    "name": "Mi Power Bank 20000mAh",
+    "category": "Electronics",
+    "price": 2199,
+    "in_stock": false,
+    "rating": 4.4,
+    "warranty": "1 year manufacturer warranty",
+    "description": "High-capacity power bank with dual USB output and fast charging.",
+    "specs": {
+      "capacity": "20000mAh",
+      "ports": "2 USB-A, 1 USB-C",
+      "output": "18W",
+      "weight": "430g"
+    },
+    "tags": [
+      "power bank",
+      "charging",
+      "travel"
+    ]
+  },
+  {
+    "id": "P-505",
+    "name": "Samsung Galaxy M Charger",
+    "category": "Electronics",
+    "price": 899,
+    "in_stock": true,
+    "rating": 4.0,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Compact 25W USB-C fast charger for Android phones.",
+    "specs": {
+      "output": "25W",
+      "connector": "USB-C",
+      "cable": "not included",
+      "weight": "55g"
+    },
+    "tags": [
+      "charger",
+      "fast charging",
+      "mobile"
+    ]
+  },
+  {
+    "id": "P-506",
+    "name": "Logitech Wireless Mouse M221",
+    "category": "Electronics",
+    "price": 999,
+    "in_stock": true,
+    "rating": 4.5,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Silent wireless mouse with compact design and reliable USB receiver.",
+    "specs": {
+      "battery": "12 months",
+      "connectivity": "2.4GHz wireless",
+      "dpi": "1000",
+      "weight": "75g"
+    },
+    "tags": [
+      "mouse",
+      "wireless",
+      "office"
+    ]
+  },
+  {
+    "id": "P-507",
+    "name": "JBL Go 3 Speaker",
+    "category": "Electronics",
+    "price": 2999,
+    "in_stock": true,
+    "rating": 4.6,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Portable Bluetooth speaker with punchy sound and waterproof body.",
+    "specs": {
+      "battery": "5hr",
+      "connectivity": "Bluetooth 5.1",
+      "water_resistance": "IP67",
+      "weight": "209g"
+    },
+    "tags": [
+      "speaker",
+      "bluetooth",
+      "portable"
+    ]
+  },
+  {
+    "id": "P-508",
+    "name": "HP K500F Gaming Keyboard",
+    "category": "Electronics",
+    "price": 1299,
+    "in_stock": false,
+    "rating": 4.1,
+    "warranty": "1 year manufacturer warranty",
+    "description": "RGB backlit wired keyboard with metal panel and gaming layout.",
+    "specs": {
+      "connectivity": "USB wired",
+      "backlight": "RGB",
+      "keys": "104",
+      "weight": "698g"
+    },
+    "tags": [
+      "keyboard",
+      "gaming",
+      "rgb"
+    ]
+  },
+  {
+    "id": "P-509",
+    "name": "Men Cotton Polo T-Shirt",
+    "category": "Fashion",
+    "price": 799,
+    "in_stock": true,
+    "rating": 4.0,
+    "warranty": "7 day replacement warranty",
+    "description": "Breathable cotton polo t-shirt suitable for casual daily wear.",
+    "specs": {
+      "material": "100% cotton",
+      "fit": "regular",
+      "sizes": "S, M, L, XL",
+      "care": "machine wash"
+    },
+    "tags": [
+      "shirt",
+      "men",
+      "cotton",
+      "size L"
+    ]
+  },
+  {
+    "id": "P-510",
+    "name": "Women Floral Kurta",
+    "category": "Fashion",
+    "price": 1199,
+    "in_stock": true,
+    "rating": 4.3,
+    "warranty": "7 day replacement warranty",
+    "description": "Soft rayon floral kurta with straight fit and three-quarter sleeves.",
+    "specs": {
+      "material": "rayon",
+      "fit": "straight",
+      "sizes": "S, M, L, XL",
+      "care": "gentle wash"
+    },
+    "tags": [
+      "kurta",
+      "women",
+      "ethnic",
+      "floral"
+    ]
+  },
+  {
+    "id": "P-511",
+    "name": "Men Slim Fit Jeans",
+    "category": "Fashion",
+    "price": 1499,
+    "in_stock": true,
+    "rating": 4.1,
+    "warranty": "7 day replacement warranty",
+    "description": "Stretch denim jeans with mid-rise waist and slim fit.",
+    "specs": {
+      "material": "cotton elastane",
+      "fit": "slim",
+      "sizes": "30, 32, 34, 36",
+      "care": "machine wash"
+    },
+    "tags": [
+      "jeans",
+      "men",
+      "denim"
+    ]
+  },
+  {
+    "id": "P-512",
+    "name": "Women Running Shoes",
+    "category": "Fashion",
+    "price": 1899,
+    "in_stock": true,
+    "rating": 4.2,
+    "warranty": "7 day replacement warranty",
+    "description": "Lightweight running shoes with cushioned sole and breathable mesh.",
+    "specs": {
+      "material": "mesh",
+      "sole": "EVA",
+      "sizes": "5, 6, 7, 8",
+      "closure": "lace-up"
+    },
+    "tags": [
+      "shoes",
+      "women",
+      "running",
+      "fitness"
+    ]
+  },
+  {
+    "id": "P-513",
+    "name": "Unisex Rain Jacket",
+    "category": "Fashion",
+    "price": 999,
+    "in_stock": false,
+    "rating": 3.9,
+    "warranty": "7 day replacement warranty",
+    "description": "Packable waterproof rain jacket with adjustable hood.",
+    "specs": {
+      "material": "polyester",
+      "waterproof": "yes",
+      "sizes": "M, L, XL",
+      "weight": "250g"
+    },
+    "tags": [
+      "jacket",
+      "rain",
+      "waterproof"
+    ]
+  },
+  {
+    "id": "P-514",
+    "name": "Leather Wallet",
+    "category": "Fashion",
+    "price": 699,
+    "in_stock": true,
+    "rating": 4.4,
+    "warranty": "7 day replacement warranty",
+    "description": "Compact genuine leather wallet with RFID-blocking card slots.",
+    "specs": {
+      "material": "leather",
+      "slots": "8 cards",
+      "rfid": "yes",
+      "color": "brown"
+    },
+    "tags": [
+      "wallet",
+      "leather",
+      "men"
+    ]
+  },
+  {
+    "id": "P-515",
+    "name": "Saree Silk Blend",
+    "category": "Fashion",
+    "price": 2499,
+    "in_stock": true,
+    "rating": 4.5,
+    "warranty": "7 day replacement warranty",
+    "description": "Elegant silk-blend saree with woven border for festive occasions.",
+    "specs": {
+      "material": "silk blend",
+      "length": "5.5m",
+      "blouse": "included",
+      "care": "dry clean"
+    },
+    "tags": [
+      "saree",
+      "women",
+      "festive"
+    ]
+  },
+  {
+    "id": "P-516",
+    "name": "Kids Denim Jacket",
+    "category": "Fashion",
+    "price": 1299,
+    "in_stock": true,
+    "rating": 4.0,
+    "warranty": "7 day replacement warranty",
+    "description": "Durable denim jacket for kids with soft lining and button closure.",
+    "specs": {
+      "material": "denim",
+      "sizes": "4-10 years",
+      "closure": "buttons",
+      "care": "machine wash"
+    },
+    "tags": [
+      "kids",
+      "jacket",
+      "denim"
+    ]
+  },
+  {
+    "id": "P-517",
+    "name": "Prestige Non-Stick Tawa",
+    "category": "Home & Kitchen",
+    "price": 899,
+    "in_stock": true,
+    "rating": 4.3,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Non-stick dosa tawa with even heating and sturdy handle.",
+    "specs": {
+      "diameter": "28cm",
+      "coating": "non-stick",
+      "induction": "yes",
+      "weight": "720g"
+    },
+    "tags": [
+      "tawa",
+      "cookware",
+      "kitchen"
+    ]
+  },
+  {
+    "id": "P-518",
+    "name": "Milton Thermosteel Bottle",
+    "category": "Home & Kitchen",
+    "price": 799,
+    "in_stock": true,
+    "rating": 4.4,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Insulated stainless steel bottle that keeps drinks hot or cold.",
+    "specs": {
+      "capacity": "1 litre",
+      "material": "stainless steel",
+      "insulation": "24hr",
+      "leakproof": "yes"
+    },
+    "tags": [
+      "bottle",
+      "steel",
+      "office"
+    ]
+  },
+  {
+    "id": "P-519",
+    "name": "Wakefit Memory Foam Pillow",
+    "category": "Home & Kitchen",
+    "price": 1199,
+    "in_stock": true,
+    "rating": 4.2,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Ergonomic memory foam pillow with washable outer cover.",
+    "specs": {
+      "material": "memory foam",
+      "size": "standard",
+      "cover": "washable",
+      "firmness": "medium"
+    },
+    "tags": [
+      "pillow",
+      "sleep",
+      "home"
+    ]
+  },
+  {
+    "id": "P-520",
+    "name": "Philips LED Bulb Pack",
+    "category": "Home & Kitchen",
+    "price": 499,
+    "in_stock": true,
+    "rating": 4.5,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Pack of four energy-efficient LED bulbs with bright white light.",
+    "specs": {
+      "wattage": "9W each",
+      "pack": "4",
+      "color": "cool daylight",
+      "base": "B22"
+    },
+    "tags": [
+      "led",
+      "bulb",
+      "lighting"
+    ]
+  },
+  {
+    "id": "P-521",
+    "name": "Borosil Glass Lunch Box",
+    "category": "Home & Kitchen",
+    "price": 1399,
+    "in_stock": false,
+    "rating": 4.1,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Microwave-safe glass lunch box set with leakproof lids.",
+    "specs": {
+      "capacity": "3 containers",
+      "material": "borosilicate glass",
+      "microwave": "yes",
+      "leakproof": "yes"
+    },
+    "tags": [
+      "lunch box",
+      "glass",
+      "office"
+    ]
+  },
+  {
+    "id": "P-522",
+    "name": "Urban Ladder Bedsheet Set",
+    "category": "Home & Kitchen",
+    "price": 1499,
+    "in_stock": true,
+    "rating": 4.0,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Cotton double bedsheet with two pillow covers and soft finish.",
+    "specs": {
+      "material": "cotton",
+      "size": "double",
+      "thread_count": "180",
+      "pieces": "3"
+    },
+    "tags": [
+      "bedsheet",
+      "cotton",
+      "bedroom"
+    ]
+  },
+  {
+    "id": "P-523",
+    "name": "Eureka Forbes Vacuum Cleaner",
+    "category": "Home & Kitchen",
+    "price": 4999,
+    "in_stock": true,
+    "rating": 4.2,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Compact dry vacuum cleaner for daily home cleaning.",
+    "specs": {
+      "power": "1000W",
+      "type": "dry vacuum",
+      "capacity": "1.5L",
+      "cord": "5m"
+    },
+    "tags": [
+      "vacuum",
+      "cleaning",
+      "home"
+    ]
+  },
+  {
+    "id": "P-524",
+    "name": "Cello Dinner Set",
+    "category": "Home & Kitchen",
+    "price": 1999,
+    "in_stock": true,
+    "rating": 4.3,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Microwave-safe dinner set for family dining.",
+    "specs": {
+      "pieces": "18",
+      "material": "opalware",
+      "microwave": "yes",
+      "serves": "6"
+    },
+    "tags": [
+      "dinner set",
+      "kitchen",
+      "opalware"
+    ]
+  },
+  {
+    "id": "P-525",
+    "name": "Lakme Sun Expert SPF 50",
+    "category": "Beauty",
+    "price": 399,
+    "in_stock": true,
+    "rating": 4.2,
+    "warranty": "7 day replacement warranty",
+    "description": "Lightweight sunscreen lotion with SPF 50 and PA+++ protection.",
+    "specs": {
+      "spf": "50",
+      "skin_type": "all skin",
+      "volume": "100ml",
+      "finish": "matte"
+    },
+    "tags": [
+      "sunscreen",
+      "skin care",
+      "spf"
+    ]
+  },
+  {
+    "id": "P-526",
+    "name": "Mamaearth Vitamin C Face Wash",
+    "category": "Beauty",
+    "price": 249,
+    "in_stock": true,
+    "rating": 4.1,
+    "warranty": "7 day replacement warranty",
+    "description": "Gentle face wash for brightening and daily cleansing.",
+    "specs": {
+      "volume": "100ml",
+      "skin_type": "all skin",
+      "key_ingredient": "vitamin C",
+      "paraben_free": "yes"
+    },
+    "tags": [
+      "face wash",
+      "vitamin c",
+      "skin care"
+    ]
+  },
+  {
+    "id": "P-527",
+    "name": "Plum Green Tea Moisturizer",
+    "category": "Beauty",
+    "price": 470,
+    "in_stock": true,
+    "rating": 4.3,
+    "warranty": "7 day replacement warranty",
+    "description": "Oil-free moisturizer for oily and acne-prone skin.",
+    "specs": {
+      "volume": "50ml",
+      "skin_type": "oily",
+      "texture": "gel cream",
+      "key_ingredient": "green tea"
+    },
+    "tags": [
+      "moisturizer",
+      "oily skin",
+      "skin care"
+    ]
+  },
+  {
+    "id": "P-528",
+    "name": "Maybelline Matte Lipstick",
+    "category": "Beauty",
+    "price": 329,
+    "in_stock": true,
+    "rating": 4.0,
+    "warranty": "7 day replacement warranty",
+    "description": "Long-lasting matte lipstick with rich color payoff.",
+    "specs": {
+      "finish": "matte",
+      "shade": "nude nuance",
+      "wear": "8hr",
+      "weight": "3.9g"
+    },
+    "tags": [
+      "lipstick",
+      "makeup",
+      "matte"
+    ]
+  },
+  {
+    "id": "P-529",
+    "name": "WOW Onion Hair Oil",
+    "category": "Beauty",
+    "price": 349,
+    "in_stock": false,
+    "rating": 4.1,
+    "warranty": "7 day replacement warranty",
+    "description": "Nourishing hair oil with onion extract for hair strength.",
+    "specs": {
+      "volume": "200ml",
+      "hair_type": "all hair",
+      "key_ingredient": "onion extract",
+      "mineral_oil_free": "yes"
+    },
+    "tags": [
+      "hair oil",
+      "hair care",
+      "onion"
+    ]
+  },
+  {
+    "id": "P-530",
+    "name": "Minimalist Niacinamide Serum",
+    "category": "Beauty",
+    "price": 599,
+    "in_stock": true,
+    "rating": 4.4,
+    "warranty": "7 day replacement warranty",
+    "description": "Lightweight serum for blemish control and oil balance.",
+    "specs": {
+      "volume": "30ml",
+      "skin_type": "oily acne-prone",
+      "ingredient": "10% niacinamide",
+      "fragrance_free": "yes"
+    },
+    "tags": [
+      "serum",
+      "niacinamide",
+      "oily skin"
+    ]
+  },
+  {
+    "id": "P-531",
+    "name": "Nivea Body Lotion",
+    "category": "Beauty",
+    "price": 299,
+    "in_stock": true,
+    "rating": 4.3,
+    "warranty": "7 day replacement warranty",
+    "description": "Deep moisture body lotion for dry skin with smooth finish.",
+    "specs": {
+      "volume": "400ml",
+      "skin_type": "dry",
+      "moisture": "48hr",
+      "texture": "lotion"
+    },
+    "tags": [
+      "body lotion",
+      "dry skin",
+      "moisturizer"
+    ]
+  },
+  {
+    "id": "P-532",
+    "name": "Colorbar Nail Lacquer",
+    "category": "Beauty",
+    "price": 199,
+    "in_stock": true,
+    "rating": 3.9,
+    "warranty": "7 day replacement warranty",
+    "description": "Quick-dry nail lacquer with glossy finish.",
+    "specs": {
+      "volume": "9ml",
+      "finish": "glossy",
+      "shade": "rose pink",
+      "dry_time": "quick"
+    },
+    "tags": [
+      "nail polish",
+      "makeup",
+      "beauty"
+    ]
+  },
+  {
+    "id": "P-533",
+    "name": "Nivia Football Storm",
+    "category": "Sports & Fitness",
+    "price": 799,
+    "in_stock": true,
+    "rating": 4.2,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Durable football for training and recreational matches.",
+    "specs": {
+      "size": "5",
+      "material": "rubberized",
+      "surface": "grass and turf",
+      "weight": "430g"
+    },
+    "tags": [
+      "football",
+      "sports",
+      "training"
+    ]
+  },
+  {
+    "id": "P-534",
+    "name": "Boldfit Yoga Mat",
+    "category": "Sports & Fitness",
+    "price": 699,
+    "in_stock": true,
+    "rating": 4.4,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Anti-skid yoga mat with cushioning for home workouts.",
+    "specs": {
+      "thickness": "6mm",
+      "material": "EVA",
+      "length": "6ft",
+      "anti_skid": "yes"
+    },
+    "tags": [
+      "yoga mat",
+      "fitness",
+      "home workout"
+    ]
+  },
+  {
+    "id": "P-535",
+    "name": "Kore PVC Dumbbells 5kg Pair",
+    "category": "Sports & Fitness",
+    "price": 999,
+    "in_stock": true,
+    "rating": 4.1,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Pair of PVC dumbbells for strength training at home.",
+    "specs": {
+      "weight": "5kg each",
+      "material": "PVC",
+      "grip": "textured",
+      "set": "pair"
+    },
+    "tags": [
+      "dumbbells",
+      "strength",
+      "home gym"
+    ]
+  },
+  {
+    "id": "P-536",
+    "name": "Yonex Mavis 350 Shuttlecock",
+    "category": "Sports & Fitness",
+    "price": 899,
+    "in_stock": true,
+    "rating": 4.5,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Nylon shuttlecocks with stable flight for badminton practice.",
+    "specs": {
+      "pack": "6",
+      "material": "nylon",
+      "speed": "medium",
+      "use": "practice"
+    },
+    "tags": [
+      "badminton",
+      "shuttlecock",
+      "sports"
+    ]
+  },
+  {
+    "id": "P-537",
+    "name": "Cosco Skipping Rope",
+    "category": "Sports & Fitness",
+    "price": 199,
+    "in_stock": true,
+    "rating": 4.0,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Adjustable skipping rope for cardio and endurance training.",
+    "specs": {
+      "length": "adjustable",
+      "handle": "foam grip",
+      "material": "PVC",
+      "weight": "120g"
+    },
+    "tags": [
+      "skipping rope",
+      "cardio",
+      "fitness"
+    ]
+  },
+  {
+    "id": "P-538",
+    "name": "Strauss Resistance Bands Set",
+    "category": "Sports & Fitness",
+    "price": 599,
+    "in_stock": false,
+    "rating": 4.2,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Set of resistance bands for mobility and strength exercises.",
+    "specs": {
+      "levels": "5",
+      "material": "latex",
+      "carry_bag": "included",
+      "use": "strength training"
+    },
+    "tags": [
+      "resistance bands",
+      "fitness",
+      "home workout"
+    ]
+  },
+  {
+    "id": "P-539",
+    "name": "Quechua Hiking Backpack",
+    "category": "Sports & Fitness",
+    "price": 2499,
+    "in_stock": true,
+    "rating": 4.3,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Lightweight hiking backpack with multiple compartments.",
+    "specs": {
+      "capacity": "30L",
+      "material": "polyester",
+      "rain_cover": "included",
+      "weight": "650g"
+    },
+    "tags": [
+      "backpack",
+      "hiking",
+      "travel"
+    ]
+  },
+  {
+    "id": "P-540",
+    "name": "SG Cricket Bat Kashmir Willow",
+    "category": "Sports & Fitness",
+    "price": 1799,
+    "in_stock": true,
+    "rating": 4.1,
+    "warranty": "1 year manufacturer warranty",
+    "description": "Kashmir willow cricket bat for tennis ball and beginner play.",
+    "specs": {
+      "material": "kashmir willow",
+      "size": "short handle",
+      "weight": "1180g",
+      "use": "beginner"
+    },
+    "tags": [
+      "cricket bat",
+      "sports",
+      "outdoor"
+    ]
+  }
+]
